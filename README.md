@@ -14,6 +14,7 @@ Daily LeetCode solutions with time and space complexity analysis
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0125-valid-palindrome](https://github.com/tapadar-tanishq/Leetcode-solutions/tree/main/0125-valid-palindrome/) | Easy |
 | [0412-fizz-buzz](https://github.com/tapadar-tanishq/Leetcode-solutions/tree/main/0412-fizz-buzz/) | Easy |
 ## Simulation
 | Problem Name | Difficulty |
@@ -63,5 +64,6 @@ Daily LeetCode solutions with time and space complexity analysis
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0125-valid-palindrome](https://github.com/tapadar-tanishq/Leetcode-solutions/tree/main/0125-valid-palindrome/) | Easy |
 | [0283-move-zeroes](https://github.com/tapadar-tanishq/Leetcode-solutions/tree/main/0283-move-zeroes/) | Easy |
 <!---LeetCode Topics End-->
