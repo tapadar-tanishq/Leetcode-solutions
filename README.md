@@ -25,6 +25,7 @@ Daily LeetCode solutions with time and space complexity analysis
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0015-3sum](https://github.com/tapadar-tanishq/Leetcode-solutions/tree/main/0015-3sum/) | Medium |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/tapadar-tanishq/Leetcode-solutions/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
 | [0217-contains-duplicate](https://github.com/tapadar-tanishq/Leetcode-solutions/tree/main/0217-contains-duplicate/) | Easy |
 | [0268-missing-number](https://github.com/tapadar-tanishq/Leetcode-solutions/tree/main/0268-missing-number/) | Easy |
@@ -53,6 +54,7 @@ Daily LeetCode solutions with time and space complexity analysis
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0015-3sum](https://github.com/tapadar-tanishq/Leetcode-solutions/tree/main/0015-3sum/) | Medium |
 | [0217-contains-duplicate](https://github.com/tapadar-tanishq/Leetcode-solutions/tree/main/0217-contains-duplicate/) | Easy |
 | [0268-missing-number](https://github.com/tapadar-tanishq/Leetcode-solutions/tree/main/0268-missing-number/) | Easy |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/tapadar-tanishq/Leetcode-solutions/tree/main/1365-how-many-numbers-are-smaller-than-the-current-number/) | Easy |
@@ -68,6 +70,7 @@ Daily LeetCode solutions with time and space complexity analysis
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0015-3sum](https://github.com/tapadar-tanishq/Leetcode-solutions/tree/main/0015-3sum/) | Medium |
 | [0125-valid-palindrome](https://github.com/tapadar-tanishq/Leetcode-solutions/tree/main/0125-valid-palindrome/) | Easy |
 | [0283-move-zeroes](https://github.com/tapadar-tanishq/Leetcode-solutions/tree/main/0283-move-zeroes/) | Easy |
 ## Binary Search
