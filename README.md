@@ -8,6 +8,7 @@ Daily LeetCode solutions with time and space complexity analysis
 | ------- | ------- |
 | [0412-fizz-buzz](https://github.com/tapadar-tanishq/Leetcode-solutions/tree/main/0412-fizz-buzz/) | Easy |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/tapadar-tanishq/Leetcode-solutions/tree/main/1295-find-numbers-with-even-number-of-digits/) | Easy |
+| [1512-number-of-good-pairs](https://github.com/tapadar-tanishq/Leetcode-solutions/tree/main/1512-number-of-good-pairs/) | Easy |
 | [2235-add-two-integers](https://github.com/tapadar-tanishq/Leetcode-solutions/tree/main/2235-add-two-integers/) | Easy |
 | [2469-convert-the-temperature](https://github.com/tapadar-tanishq/Leetcode-solutions/tree/main/2469-convert-the-temperature/) | Easy |
 ## String
@@ -25,6 +26,7 @@ Daily LeetCode solutions with time and space complexity analysis
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/tapadar-tanishq/Leetcode-solutions/tree/main/1295-find-numbers-with-even-number-of-digits/) | Easy |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/tapadar-tanishq/Leetcode-solutions/tree/main/1365-how-many-numbers-are-smaller-than-the-current-number/) | Easy |
 | [1480-running-sum-of-1d-array](https://github.com/tapadar-tanishq/Leetcode-solutions/tree/main/1480-running-sum-of-1d-array/) | Easy |
+| [1512-number-of-good-pairs](https://github.com/tapadar-tanishq/Leetcode-solutions/tree/main/1512-number-of-good-pairs/) | Easy |
 | [1672-richest-customer-wealth](https://github.com/tapadar-tanishq/Leetcode-solutions/tree/main/1672-richest-customer-wealth/) | Easy |
 | [1929-concatenation-of-array](https://github.com/tapadar-tanishq/Leetcode-solutions/tree/main/1929-concatenation-of-array/) | Easy |
 ## Prefix Sum
@@ -39,6 +41,7 @@ Daily LeetCode solutions with time and space complexity analysis
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/tapadar-tanishq/Leetcode-solutions/tree/main/1365-how-many-numbers-are-smaller-than-the-current-number/) | Easy |
+| [1512-number-of-good-pairs](https://github.com/tapadar-tanishq/Leetcode-solutions/tree/main/1512-number-of-good-pairs/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -47,4 +50,5 @@ Daily LeetCode solutions with time and space complexity analysis
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/tapadar-tanishq/Leetcode-solutions/tree/main/1365-how-many-numbers-are-smaller-than-the-current-number/) | Easy |
+| [1512-number-of-good-pairs](https://github.com/tapadar-tanishq/Leetcode-solutions/tree/main/1512-number-of-good-pairs/) | Easy |
 <!---LeetCode Topics End-->
